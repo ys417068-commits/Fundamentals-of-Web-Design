@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.hero{
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* width:200px; */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    background-image:url("./zomato.jpg");
+}
+.home{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.h1{
+    font-size: 120px;
+    border-radius: 30px;
+    color:white;
+}
+.h2{
+    font-size: 50px;
+    border-radius: 15px;
+    color: whitesmoke;
+}
+.h3{
+    font-size: 50px;
+    border-radius: 15px;
+    color: whitesmoke;
+
+}
+
+.h4{
+    font-size: 30px;
+    border-radius: 15px;
+    color: whitesmoke;
+    
+}
+.button{
+    display: flex;
+    gap: 40px;
+}
+.btn1{
+    padding: 15px 20px;
+    background-color: black;
+    color: rgb(241, 237, 227);
+    border-radius: 15px;
+
+}
