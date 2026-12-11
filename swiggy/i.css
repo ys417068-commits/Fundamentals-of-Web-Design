@@ -1,0 +1,65 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.header{
+    height: 40px;
+    display: flex;
+    align-items:center ;
+    justify-content:space-between;
+    background-color:tan;
+    font-family: none;
+    font-size: medium;
+    color: whitesmoke;
+
+
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    width: 250px;
+    background-color:transparent;
+    font-size: 40px;
+
+}
+.hero{
+    /* background-color: aqua; */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    font-size: 25px;
+}
+.btn1{
+    background-color: rgb(255, 82, 0);
+    color:whitesmoke;
+    font-size: 20px;
+    redius: 5px;
+    border-radius: 7px;
+}
+.btn2{
+    background-color:black;
+    color:whitesmoke;
+    font-size: 20px;
+    border-radius: 7px;
+
+
+}
+.box{
+    background-color: rgb(255, 82, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    background:cover;
+    height: 100vh;
+    color: whitesmoke;
+}
+.search{
+    display: flex;
+    justify-content: center;
+    gap:20px ;
+    border-radius: 10px;
+}
